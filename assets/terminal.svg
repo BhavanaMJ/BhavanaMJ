@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Animated Terminal Introduction">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; }
+      .cmd { fill: #22D3EE; font-weight: 600; }
+      .prompt { fill: #8B5CF6; font-weight: 700; }
+      .out { fill: #E5E7EB; }
+      .muted { fill: #94A3B8; }
+      .line { opacity: 0; animation: reveal 0.45s ease-out forwards; }
+      .l1 { animation-delay: 0.2s; }
+      .l2 { animation-delay: 0.9s; }
+      .l3 { animation-delay: 1.6s; }
+      .l4 { animation-delay: 2.3s; }
+      .l5 { animation-delay: 3.0s; }
+      .l6 { animation-delay: 3.7s; }
+      .cursor { animation: blink 1s step-end infinite; }
+      @keyframes reveal { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="900" height="300" rx="12" fill="#0D1224"/>
+  <rect x="1" y="1" width="898" height="298" rx="11" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="34" rx="11" fill="#11172A"/>
+  <line x1="1" y1="35" x2="899" y2="35" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="22" cy="18" r="5" fill="#EF4444" fill-opacity="0.85"/>
+  <circle cx="40" cy="18" r="5" fill="#F59E0B" fill-opacity="0.85"/>
+  <circle cx="58" cy="18" r="5" fill="#10B981" fill-opacity="0.85"/>
+  <text x="450" y="22" text-anchor="middle" class="mono muted" font-size="12">bhavana@ai-lab: ~/workspace — zsh</text>
+
+  <g class="mono line l1" transform="translate(28, 68)">
+    <text class="prompt">bhavana@ai-lab:~$</text>
+    <text x="148" class="cmd">whoami</text>
+    <text y="22" class="out">Bhavana M J  —  Early-Career Software &amp; AI/ML Engineer</text>
+  </g>
+
+  <g class="mono line l2" transform="translate(28, 118)">
+    <text class="prompt">bhavana@ai-lab:~$</text>
+    <text x="148" class="cmd">cat role.txt</text>
+    <text y="22" class="out">AI/ML Engineer  |  Software Developer  |  AI Systems Builder</text>
+  </g>
+
+  <g class="mono line l3" transform="translate(28, 168)">
+    <text class="prompt">bhavana@ai-lab:~$</text>
+    <text x="148" class="cmd">echo $LOCATION</text>
+    <text y="22" class="out">Bengaluru, India</text>
+  </g>
+
+  <g class="mono line l4" transform="translate(28, 218)">
+    <text class="prompt">bhavana@ai-lab:~$</text>
+    <text x="148" class="cmd">ls interests/</text>
+    <text y="22" class="out">artificial-intelligence/   computer-vision/   ai-agents/   local-first-ai/   backend-systems/</text>
+  </g>
+
+  <g class="mono line l5" transform="translate(28, 268)">
+    <text class="prompt">bhavana@ai-lab:~$</text>
+    <text x="148" class="cmd">./status --focus</text>
+    <text x="284" class="muted" font-size="12.5">"Designing, testing, and documenting end-to-end AI-powered software."</text>
+    <rect x="812" y="-12" width="8" height="16" fill="#22D3EE" class="cursor"/>
+  </g>
+</svg>

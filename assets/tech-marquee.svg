@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 172" width="900" height="172" role="img" aria-label="Animated Technology Stack Marquee">
+  <defs>
+    <clipPath id="clipBox"><rect x="12" y="12" width="876" height="148" rx="10"/></clipPath>
+    <linearGradient id="fadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080B16"/>
+      <stop offset="100%" stop-color="#080B16" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080B16" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#080B16"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .m1 { animation: scrollL 34s linear infinite; }
+      .m2 { animation: scrollR 38s linear infinite; }
+      @keyframes scrollL { from { transform: translateX(0); } to { transform: translateX(-1455px); } }
+      @keyframes scrollR { from { transform: translateX(-1524px); } to { transform: translateX(0); } }
+    </style>
+  </defs>
+  <rect width="900" height="172" rx="12" fill="#080B16" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="24" y="34" class="mono" font-size="11.5" fill="#94A3B8">CORE_LANGUAGES · AI_ML · COMPUTER_VISION · BACKEND · FRONTEND · MOBILE_DESKTOP · DATABASES · INFRA</text>
+  <g clip-path="url(#clipBox)">
+    <g class="m1"><g transform="translate(0, 56)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Python</text></g>
+    <g transform="translate(100, 56)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Java</text></g>
+    <g transform="translate(196, 56)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#94A3B8"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">C</text></g>
+    <g transform="translate(292, 56)"><rect width="124" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">TypeScript</text></g>
+    <g transform="translate(428, 56)"><rect width="124" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">JavaScript</text></g>
+    <g transform="translate(564, 56)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">SQL</text></g>
+    <g transform="translate(660, 56)"><rect width="97" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">PyTorch</text></g>
+    <g transform="translate(769, 56)"><rect width="124" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">TensorFlow</text></g>
+    <g transform="translate(905, 56)"><rect width="142" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">scikit-learn</text></g>
+    <g transform="translate(1059, 56)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">pandas</text></g>
+    <g transform="translate(1159, 56)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">NumPy</text></g>
+    <g transform="translate(1255, 56)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">OpenCV</text></g>
+    <g transform="translate(1355, 56)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">YOLOv8</text></g>
+    <g transform="translate(1455, 56)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Python</text></g>
+    <g transform="translate(1555, 56)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Java</text></g>
+    <g transform="translate(1651, 56)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#94A3B8"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">C</text></g>
+    <g transform="translate(1747, 56)"><rect width="124" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">TypeScript</text></g>
+    <g transform="translate(1883, 56)"><rect width="124" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">JavaScript</text></g>
+    <g transform="translate(2019, 56)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">SQL</text></g>
+    <g transform="translate(2115, 56)"><rect width="97" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">PyTorch</text></g>
+    <g transform="translate(2224, 56)"><rect width="124" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">TensorFlow</text></g>
+    <g transform="translate(2360, 56)"><rect width="142" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">scikit-learn</text></g>
+    <g transform="translate(2514, 56)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">pandas</text></g>
+    <g transform="translate(2614, 56)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">NumPy</text></g>
+    <g transform="translate(2710, 56)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">OpenCV</text></g>
+    <g transform="translate(2810, 56)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">YOLOv8</text></g></g>
+    <g class="m2"><g transform="translate(0, 112)"><rect width="97" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">FastAPI</text></g>
+    <g transform="translate(109, 112)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Django</text></g>
+    <g transform="translate(209, 112)"><rect width="97" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Node.js</text></g>
+    <g transform="translate(318, 112)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">React</text></g>
+    <g transform="translate(414, 112)"><rect width="97" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Next.js</text></g>
+    <g transform="translate(523, 112)"><rect width="97" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Flutter</text></g>
+    <g transform="translate(632, 112)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Dart</text></g>
+    <g transform="translate(728, 112)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Tauri</text></g>
+    <g transform="translate(824, 112)"><rect width="124" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">PostgreSQL</text></g>
+    <g transform="translate(960, 112)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">SQLite</text></g>
+    <g transform="translate(1060, 112)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">MySQL</text></g>
+    <g transform="translate(1156, 112)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Docker</text></g>
+    <g transform="translate(1256, 112)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Git</text></g>
+    <g transform="translate(1352, 112)"><rect width="160" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">GitHub Actions</text></g>
+    <g transform="translate(1524, 112)"><rect width="97" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">FastAPI</text></g>
+    <g transform="translate(1633, 112)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Django</text></g>
+    <g transform="translate(1733, 112)"><rect width="97" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Node.js</text></g>
+    <g transform="translate(1842, 112)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">React</text></g>
+    <g transform="translate(1938, 112)"><rect width="97" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Next.js</text></g>
+    <g transform="translate(2047, 112)"><rect width="97" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Flutter</text></g>
+    <g transform="translate(2156, 112)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Dart</text></g>
+    <g transform="translate(2252, 112)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Tauri</text></g>
+    <g transform="translate(2348, 112)"><rect width="124" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">PostgreSQL</text></g>
+    <g transform="translate(2484, 112)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">SQLite</text></g>
+    <g transform="translate(2584, 112)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">MySQL</text></g>
+    <g transform="translate(2680, 112)"><rect width="88" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#22D3EE"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Docker</text></g>
+    <g transform="translate(2780, 112)"><rect width="84" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#8B5CF6"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">Git</text></g>
+    <g transform="translate(2876, 112)"><rect width="160" height="34" rx="7" fill="#11172A" stroke="#1E293B" stroke-width="1.2"/><circle cx="14" cy="17" r="3.5" fill="#C4B5FD"/><text x="26" y="21" class="mono" font-size="12.5" fill="#E5E7EB">GitHub Actions</text></g></g>
+  </g>
+  <rect x="12" y="44" width="54" height="116" fill="url(#fadeL)"/>
+  <rect x="834" y="44" width="54" height="116" fill="url(#fadeR)"/>
+</svg>
